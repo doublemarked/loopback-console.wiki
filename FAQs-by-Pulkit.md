@@ -18,4 +18,16 @@ $ cd myProject
 $ npm install --save loopback-console
 $ $(npm bin)/loopback-console .
    ```
-    *  Use --save instead of --save-dev because it’s also very useful as an admin console on production. This is why it was originally built!
+     *  Use `--save` instead of `--save-dev` because it’s also very useful as an admin console on production. This is why it was originally built!
+* What's all this `$(npm bin)` business? Am i supposed to replace or substitute that?
+  * No! `$(npm bin)` will be automagically resolved by your shell. For example:
+
+    ```
+$ cd myProject
+$ echo $(npm bin)
+/Users/xxx/dev/myProject/node_modules/.bin
+
+$ cd myProject
+$ ls -alrt $(npm bin)/loopback-console
+/Users/xxx/dev/myProject/node_modules/.bin/loopback-console -> ../loopback-console/bin/loopback-console
+    ```
