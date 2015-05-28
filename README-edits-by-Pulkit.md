@@ -1,12 +1,22 @@
 # loopback-console
-A console of convenience for Loopback API projects. You can launch the terminal/console/cmd-line and do things like:
+A console of convenience for Loopback API projects. You can launch the terminal/console/cmd-line and do things like `user.find({})`
 
 ```
+$ cd yourLoopbackProject
+##
+# Use `--save` not `--save-dev` because it’s also very useful as
+# an admin console on production. This is why we originally made it.
+##
+$ npm install --save loopback-console
+$ ./node_modules/loopback-console/bin/loopback-console .
+============================================
+...
+  - Models: user, accessToken, ACL, RoleMapping, Role, ...
+============================================
+
 loopback > var allUsers = user.find({})
-
 loopback > allUsers
-
-# prints out all your users
+# prints out
 [ { username: 'test',
     password: '...',
     email: 'user@govright.org',
@@ -39,6 +49,33 @@ It is recommended that you add this to your package.json scripts as follows,
 ```
 
 It can then be executed as `npm run console`.
+
+```
+$ cd yourLoopbackProject
+##
+# Use `--save` not `--save-dev` because it’s also very useful as
+# an admin console on production. This is why we originally made it.
+##
+$ npm install --save loopback-console
+$ ./node_modules/loopback-console/bin/loopback-console .
+============================================
+...
+  - Models: user, accessToken, ACL, RoleMapping, Role, ...
+============================================
+
+loopback > var allUsers = user.find({})
+loopback > allUsers
+# prints out
+[ { username: 'test',
+    password: '...',
+    email: 'user@govright.org',
+    id: 'useruseruseruseruseruser' },
+  ...
+  { username: 'admin',
+    password: '...',
+    email: 'admin@govright.org'
+    id: aaaaaaaaaaaaaaaaaaaaaaaa } ]
+```
 
 ## Integrated
 
