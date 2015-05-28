@@ -1,14 +1,19 @@
 * Is it a bad idea to install `loopback-console` globally?
-** There are pros and cons:
-*** You can quickly debug any number of loopback projects without tinkering with the local setup of each one
+  * You can quickly debug any number of loopback projects without tinkering with the local setup of each one
 
-  ```
+    ```
 $ npm install -g loopback-console
 /Users/xxx/.nvm/v0.xx.xx/bin/loopback-console -> /Users/xxx/.nvm/v0.xx.xx/lib/node_modules/loopback-console/bin/loopback-console
 loopback-console@0.1.0 /Users/xxx/.nvm/v0.xx.xx/lib/node_modules/loopback-console
 ├── repl.history@0.1.3
 ├── app-root-path@1.0.0
 └── lodash@3.9.3
-  ```
-***  But this means you might miss-the-chance-to or forget-to leverage the `integrated` approach which comes with `npm install -g --save loopback-console`
-**** Yes, but use `--save` instead of `--save-dev` because it’s also very useful as an admin console on production. This is why it was originally built!
+$ cd myProject
+$ loopback-console .
+    ```
+  * But this means you might miss-the-chance-to or forget-to leverage the `integrated` approach which comes with a local install.
+    ```
+$ cd myProject
+$ npm install --save loopback-console
+$ $(npm bin)/loopback-console .
+   ```
