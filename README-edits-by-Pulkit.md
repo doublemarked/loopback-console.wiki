@@ -5,6 +5,7 @@ A console of convenience for Loopback API projects. You can launch the terminal/
 $ cd yourLoopbackProject
 $ npm install --save loopback-console
 $ ./node_modules/loopback-console/bin/loopback-console .
+#----------- REPL started -----------#
 loopback > var allUsers = user.find({})
 loopback > allUsers
 # prints out
