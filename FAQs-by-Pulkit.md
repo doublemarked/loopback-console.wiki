@@ -18,3 +18,4 @@ $ cd myProject
 $ npm install --save loopback-console
 $ $(npm bin)/loopback-console .
    ```
+    *  Use --save instead of --save-dev because it’s also very useful as an admin console on production. This is why it was originally built!
