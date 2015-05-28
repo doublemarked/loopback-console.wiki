@@ -1,5 +1,22 @@
 # loopback-console
-A console of convenience for Loopback API projects
+A console of convenience for Loopback API projects. You can launch the terminal/console/cmd-line and do things like:
+
+```
+loopback > var allUsers = user.find({})
+
+loopback > allUsers
+
+# prints out all your users
+[ { username: 'test',
+    password: '...',
+    email: 'user@govright.org',
+    id: 'useruseruseruseruseruser' },
+  ...
+  { username: 'admin',
+    password: '...',
+    email: 'admin@govright.org'
+    id: aaaaaaaaaaaaaaaaaaaaaaaa } ]
+```
 
 # Usage
 
