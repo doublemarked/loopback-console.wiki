@@ -3,17 +3,8 @@ A console of convenience for Loopback API projects. You can launch the terminal/
 
 ```
 $ cd yourLoopbackProject
-##
-# Use `--save` not `--save-dev` because it’s also very useful as
-# an admin console on production. This is why we originally made it.
-##
 $ npm install --save loopback-console
 $ ./node_modules/loopback-console/bin/loopback-console .
-============================================
-...
-  - Models: user, accessToken, ACL, RoleMapping, Role, ...
-============================================
-
 loopback > var allUsers = user.find({})
 loopback > allUsers
 # prints out
