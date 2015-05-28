@@ -24,14 +24,19 @@ loopback > allUsers._settledValue.length
 3. Include one of the related models and check the value for a specific position in results array
 
   ```
-loopback > var related = UserModel.find({include:'storeConfigModels'})
-loopback > related._settledValue[0]
-{ username: 'admin@shoppinpal.com',
-  email: 'admin@shoppinpal.com',
-  id: 1,
-  storeConfigModels: 
-   [ { name: 'xxx',
-       currencyCode: 'USD',
-       teamAdmin: [Object],
-       objectId: 2 } ] }
+  loopback > var related = UserModel.find({include:'storeConfigModels'})
+  loopback > related._settledValue[0]
+  {
+    username: 'admin@shoppinpal.com',
+    email: 'admin@shoppinpal.com',
+    id: 1,
+    storeConfigModels: [
+      {
+         name: 'xxx',
+         currencyCode: 'USD',
+         teamAdmin: [Object],
+         objectId: 2
+      }
+    ]
+  }
   ```
