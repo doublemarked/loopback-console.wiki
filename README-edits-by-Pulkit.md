@@ -1,5 +1,5 @@
 # loopback-console
-A console of convenience for Loopback API projects. You can launch the terminal/console/cmd-line and do things like `user.find({})`
+A console of convenience for Loopback API projects. You can launch the terminal/console/cmd-line and do things like `User.find({})`
 
 ```
 $ cd yourLoopbackProject
@@ -8,7 +8,7 @@ $ ./node_modules/loopback-console/bin/loopback-console .
 
 #----------- REPL started -----------#
 
-loopback > var allUsers = user.find({})
+loopback > var allUsers = User.find({})
 loopback > allUsers
 [ { username: 'test',
     password: '...',
