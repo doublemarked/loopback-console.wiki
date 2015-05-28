@@ -31,3 +31,11 @@ $ cd myProject
 $ ls -alrt $(npm bin)/loopback-console
 /Users/xxx/dev/myProject/node_modules/.bin/loopback-console -> ../loopback-console/bin/loopback-console
     ```
+  * Which is why setting up your package.json with:
+
+    ```
+    "scripts": {
+        "console": "$(npm bin)/loopback-console ."
+    }
+    ```
+    resolves the local path and allow you to execute `npm run console` for quick access.
