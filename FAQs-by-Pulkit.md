@@ -12,6 +12,7 @@ $ cd myProject
 $ loopback-console .
     ```
   * But this means you might miss-the-chance-to or forget-to leverage the `integrated` approach which comes with a local install.
+
     ```
 $ cd myProject
 $ npm install --save loopback-console
