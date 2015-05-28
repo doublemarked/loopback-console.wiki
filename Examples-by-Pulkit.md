@@ -22,6 +22,7 @@ loopback > allUsers._settledValue.length
 20
   ```
 3. Include one of the related models and check the value for a specific position in results array
+
   ```
 loopback > var related = UserModel.find({include:'storeConfigModels'})
 loopback > related._settledValue[0]
@@ -33,4 +34,4 @@ loopback > related._settledValue[0]
        currencyCode: 'USD',
        teamAdmin: [Object],
        objectId: 2 } ] }
-```
+  ```
