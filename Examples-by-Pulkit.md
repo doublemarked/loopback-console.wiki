@@ -13,6 +13,7 @@ $ $(npm bin)/loopback-console .
 ============================================
   ```
 2. List all users
+
   ```
 loopback > var allUsers = UserModel.find({})
 loopback > allUsers._settledValue
