@@ -41,7 +41,9 @@ loopback > allUsers._settledValue.length
   }
   ```
 
-4. ```
+4. Another example:
+
+  ```
 loopback > var allUsers = UserModel.find({include:'roles'},cb)
 ...
 loopback > result[0]
@@ -56,4 +58,4 @@ loopback > result[0]
        created: Mon Jun 22 2015 17:11:54 GMT-0500 (CDT),
        modified: Mon Jun 22 2015 17:11:54 GMT-0500 (CDT),
        id: 1 } ] }
-```
+  ```
