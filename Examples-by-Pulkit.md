@@ -40,3 +40,20 @@ loopback > allUsers._settledValue.length
     ]
   }
   ```
+
+4. ```
+loopback > var allUsers = UserModel.find({include:'roles'},cb)
+...
+loopback > result[0]
+{ realm: 'portal',
+  username: 'admin@shoppinpal.com',
+  password: '...',
+  email: 'admin@shoppinpal.com',
+  seedWithRole: 'admin',
+  id: 1,
+  roles: 
+   [ { name: 'admin',
+       created: Mon Jun 22 2015 17:11:54 GMT-0500 (CDT),
+       modified: Mon Jun 22 2015 17:11:54 GMT-0500 (CDT),
+       id: 1 } ] }
+```
