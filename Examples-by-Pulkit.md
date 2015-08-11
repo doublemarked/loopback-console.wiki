@@ -70,6 +70,7 @@ $ MONGOLAB_URI="mongodb://user:pwd@mongo.com/myDB" \
 > StoreModel.find({where:{name:'41st Gift Shop'}},cb)
 
 > StoreModel.find({where:{name: {like:'41st Gift Shop'} }},cb)
+
   loopback:connector:mongodb all +10s StoreModel { where: { name: { like: '41st Gift Shop' } } }
   loopback:connector:mongodb MongoDB: model=StoreModel command=find +0ms [ { name: { '$regex': /41st Gift Shop/ } }, [Function] ]
 
