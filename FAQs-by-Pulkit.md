@@ -1,3 +1,6 @@
+* What is `loopback-console` and what it isn't?
+The console exists kind of like a single extended web-based request ... it’s not exactly a request, but that’s essentially how it’s operating. There’s a dummy context created which simulates the web context. But you don’t have any of the web handles like http req/res ... so it’s not really for testing remote methods (though that’s something that should be added maybe), it’s more for testing models.
+
 * Is it a bad idea to install `loopback-console` globally?
   * You can quickly debug any number of loopback projects without tinkering with the local setup of each one
 
