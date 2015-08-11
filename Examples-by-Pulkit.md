@@ -58,4 +58,6 @@ loopback > result[0]
        created: Mon Jun 22 2015 17:11:54 GMT-0500 (CDT),
        modified: Mon Jun 22 2015 17:11:54 GMT-0500 (CDT),
        id: 1 } ] }
+...
+loopback > var myStore = StoreModel.find({where:{name:'41st Gift Shop'}},cb)
   ```
