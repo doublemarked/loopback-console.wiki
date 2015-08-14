@@ -41,6 +41,25 @@ loopback > allUsers._settledValue.length
   }
   ```
 
+3. Chaining based on `then` works too:
+```
+loopback > ReportModel.findById('...').then(function(result){console.log('hello',result)})
+...
+{ _bitField: 0,
+  _fulfillmentHandler0: undefined,
+  _rejectionHandler0: undefined,
+  _progressHandler0: undefined,
+  _promise0: undefined,
+  _receiver0: undefined,
+  _settledValue: undefined }
+...
+loopback > hello { name: '...',
+  created: Thu Aug 13 2015 08:20:59 GMT-0500 (CDT),
+  state: '...',
+  supplier: { id: '...', name: '...' },
+  ...
+  id: ... }
+```
 4. Another example:
 
   ```
@@ -87,4 +106,8 @@ $ MONGOLAB_URI="mongodb://user:pwd@mongo.com/myDB" \
 > StockOrderLineitemModel.find({"where":{"reportId":"55cc99bb3b52a6ebdeed394f"},"limit":1,"skip":1},cb)
 # should match the 3rd doc result
 > StockOrderLineitemModel.find({"where":{"reportId":"55cc99bb3b52a6ebdeed394f"},"limit":1,"skip":2},cb)
+
+
+> ReportModel.findById('55cc99bb3b52a6ebdeed394f',cb)
+> ReportModel.findById('55cc99bb3b52a6ebdeed394f', {include: ['stockOrderLineitemModels']},cb)
 ```
