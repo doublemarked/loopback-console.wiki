@@ -82,7 +82,8 @@ loopback > result[0]
   ```
 
 6. more ...
-```
+
+  ```
 $ MONGOLAB_URI="mongodb://user:pwd@mongo.com/myDB" \
   NODE_ENV=dev \
   DEBUG=loopback:connector:* \
@@ -112,4 +113,5 @@ $ MONGOLAB_URI="mongodb://user:pwd@mongo.com/myDB" \
 
 > ReportModel.findById('55cc99bb3b52a6ebdeed394f',cb)
 > ReportModel.findById('55cc99bb3b52a6ebdeed394f', {include: ['stockOrderLineitemModels']},cb)
-```
+> ReportModel.findById('55cc99bb3b52a6ebdeed394f', { include: {relation: 'stockOrderLineitemModels', scope: {skip:0,limit:5} } },cb)
+  ```
