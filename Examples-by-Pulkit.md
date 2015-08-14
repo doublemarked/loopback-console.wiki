@@ -43,7 +43,7 @@ loopback > allUsers._settledValue.length
 
 4. Chaining based on `then` works too:
 
-```
+  ```
 loopback > ReportModel.findById('...').then(function(result){console.log('hello',result)})
 ...
 { _bitField: 0,
@@ -60,7 +60,7 @@ loopback > hello { name: '...',
   supplier: { id: '...', name: '...' },
   ...
   id: ... }
-```
+  ```
 
 5. Another example:
 
