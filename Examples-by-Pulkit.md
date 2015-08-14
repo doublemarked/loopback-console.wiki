@@ -77,4 +77,14 @@ $ MONGOLAB_URI="mongodb://user:pwd@mongo.com/myDB" \
 > StoreModel.find({where:{name: {like:'41st.Gift.Shop'} }},cb)
   loopback:connector:mongodb all +2m StoreModel { where: { name: { like: '41st.Gift.Shop' } } }
   loopback:connector:mongodb MongoDB: model=StoreModel command=find +1ms [ { name: { '$regex': /41st.Gift.Shop/ } }, [Function] ]
+
+> StockOrderLineitemModel.count({"reportId":"55cc99bb3b52a6ebdeed394f"},cb)
+# show me 3 docs
+> StockOrderLineitemModel.find({"where":{"reportId":"55cc99bb3b52a6ebdeed394f"},"limit":3,"skip":0},cb)
+# should match the 1st doc result
+> StockOrderLineitemModel.find({"where":{"reportId":"55cc99bb3b52a6ebdeed394f"},"limit":1,"skip":0},cb)
+# should match the 2nd doc result
+> StockOrderLineitemModel.find({"where":{"reportId":"55cc99bb3b52a6ebdeed394f"},"limit":1,"skip":1},cb)
+# should match the 3rd doc result
+> StockOrderLineitemModel.find({"where":{"reportId":"55cc99bb3b52a6ebdeed394f"},"limit":1,"skip":2},cb)
 ```
