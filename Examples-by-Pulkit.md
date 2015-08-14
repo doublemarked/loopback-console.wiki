@@ -41,7 +41,8 @@ loopback > allUsers._settledValue.length
   }
   ```
 
-3. Chaining based on `then` works too:
+4. Chaining based on `then` works too:
+
 ```
 loopback > ReportModel.findById('...').then(function(result){console.log('hello',result)})
 ...
@@ -60,7 +61,8 @@ loopback > hello { name: '...',
   ...
   id: ... }
 ```
-4. Another example:
+
+5. Another example:
 
   ```
 loopback > var allUsers = UserModel.find({include:'roles'},cb)
@@ -79,7 +81,7 @@ loopback > result[0]
        id: 1 } ] }
   ```
 
-5. more ...
+6. more ...
 ```
 $ MONGOLAB_URI="mongodb://user:pwd@mongo.com/myDB" \
   NODE_ENV=dev \
